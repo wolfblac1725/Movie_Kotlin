@@ -2,7 +2,6 @@ package com.erik.canseco.movies.presentation.screen.moviedetail
 
 import android.content.res.Configuration.UI_MODE_NIGHT_NO
 import android.content.res.Configuration.UI_MODE_NIGHT_YES
-import android.util.Log
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -122,7 +121,6 @@ fun DetailMovieScreen(
                 .verticalScroll(rememberScrollState())
             ) {
                 val imageUrl= BuildConfig.IMAGE_URL + state.movie?.backdrop_path
-                Log.e("imageUrl", imageUrl)
                 SubcomposeAsyncImage(
                     model = ImageRequest.Builder(LocalContext.current)
                         .data(imageUrl)

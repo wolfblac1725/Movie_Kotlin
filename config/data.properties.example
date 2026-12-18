@@ -1,0 +1,6 @@
+# Copia este archivo como config/data.properties y rellena los valores.
+# config/data.properties está en .gitignore: nunca lo subas al repositorio.
+BASE_URL = "https://api.themoviedb.org/3/"
+IMAGE_URL = "https://image.tmdb.org/t/p/w500"
+API_KEY = "TU_API_KEY_DE_TMDB"
+LANGUAGE = "es-ES"

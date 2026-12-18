@@ -78,8 +78,16 @@ android {
     }
 }
 fun configureProps( buildType: ApplicationBuildType){
+    // config/data.properties NO se versiona (contiene la API key de TMDB).
+    // Copia config/data.properties.example a config/data.properties y rellena tus valores.
+    val dataFile = file("../config/data.properties")
+    if (!dataFile.exists()) {
+        throw GradleException(
+            "Falta config/data.properties. Copia config/data.properties.example y agrega tu API key de TMDB."
+        )
+    }
     val data = Properties()
-    data.load(FileInputStream(file("../config/data.properties")))
+    FileInputStream(dataFile).use { data.load(it) }
     setBuildPropsByEnv( data, buildType)
 
 }

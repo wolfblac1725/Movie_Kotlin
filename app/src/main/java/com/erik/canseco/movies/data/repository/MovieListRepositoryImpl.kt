@@ -166,7 +166,9 @@ class MovieListRepositoryImpl @Inject constructor(
                 emit(Resource.Success(movieGenres))
             }catch (e: IOException){
                 Log.e("Error",e.toString())
+                emit(Resource.Error("No se pudieron cargar los géneros"))
             }
+            emit(Resource.Loading(false))
         }
 
     }
