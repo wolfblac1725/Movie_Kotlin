@@ -2,7 +2,7 @@ package com.erik.canseco.movies.utility
 
 object UtilityFun {
     fun formatYears(date: String): String{
-        return date.substring(0,4)
+        return date.take(4)
     }
 
     fun toCategory(categoryType: TypeShared): String {

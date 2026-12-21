@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Secretos: API key de TMDB
+/config/data.properties
+
+# Artefactos firmados de release
+/app/release/
